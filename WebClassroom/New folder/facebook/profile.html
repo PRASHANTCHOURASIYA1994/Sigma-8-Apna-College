@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Prash | Facebook</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a href="index.html" class="logo-circle">f</a>
+          <input
+            class="search-input"
+            placeholder="Search Facebook"
+            type="search"
+          />
+        </div>
+        <div class="topbar-center">
+          <button class="nav-icon-button">Home</button>
+          <button class="nav-icon-button">Watch</button>
+          <button class="nav-icon-button">Marketplace</button>
+          <button class="nav-icon-button">Groups</button>
+        </div>
+        <div class="topbar-right">
+          <button class="circle-button">+</button>
+          <button class="circle-button">💬</button>
+          <button class="circle-button">🔔</button>
+          <button class="profile-chip">
+            <span class="avatar avatar-sm">P</span>
+            <span>Prash</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar sidebar-left">
+          <ul class="left-menu">
+            <li class="left-menu-item left-menu-active">
+              <div class="avatar avatar-sm avatar-blue">P</div>
+              <span>Prash</span>
+            </li>
+          </ul>
+        </aside>
+
+        <section class="profile-page">
+          <div class="profile-cover" id="profile-cover">
+            <label for="cover-upload" class="cover-upload-button">Edit cover photo</label>
+            <input
+              id="cover-upload"
+              type="file"
+              accept="image/*"
+              class="hidden-file-input"
+            />
+          </div>
+          <div class="profile-main">
+            <div class="profile-avatar-wrapper">
+              <div class="avatar avatar-xl avatar-blue" id="profile-avatar">
+                P
+                <label for="avatar-upload" class="avatar-upload-badge">📷</label>
+                <input
+                  id="avatar-upload"
+                  type="file"
+                  accept="image/*"
+                  class="hidden-file-input"
+                />
+              </div>
+            </div>
+            <div class="profile-header-row">
+              <div>
+                <h1 class="profile-name">Prash</h1>
+                <div class="profile-subtitle">100 friends · 12 mutual</div>
+              </div>
+              <div class="profile-actions">
+                <button class="profile-action primary">Add friend</button>
+                <button class="profile-action secondary">Message</button>
+                <button class="profile-action tertiary">More</button>
+              </div>
+            </div>
+            <div class="profile-tabs">
+              <button class="profile-tab profile-tab-active">Posts</button>
+              <button class="profile-tab">About</button>
+              <button class="profile-tab">Friends</button>
+              <button class="profile-tab">Photos</button>
+            </div>
+            <div class="profile-content">
+              <section class="profile-intro">
+                <h2 class="profile-section-title">Intro</h2>
+                <ul class="profile-intro-list">
+                  <li>Developer at Sigma Social</li>
+                  <li>Lives in Internet</li>
+                  <li>Joined 2026</li>
+                </ul>
+              </section>
+              <section class="profile-posts">
+                <h2 class="profile-section-title">Posts</h2>
+                <div id="profile-posts-container"></div>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <aside class="sidebar sidebar-right">
+          <section class="right-section">
+            <h3 class="right-title">Sponsored</h3>
+            <div class="sponsored-item">
+              <div class="sponsored-thumb sponsored-thumb-1"></div>
+              <div class="sponsored-text">
+                <div class="sponsored-heading">Build with Cursor</div>
+                <div class="sponsored-sub">Ship full‑stack faster.</div>
+              </div>
+            </div>
+            <div class="sponsored-item">
+              <div class="sponsored-thumb sponsored-thumb-2"></div>
+              <div class="sponsored-text">
+                <div class="sponsored-heading">Sigma Social UI</div>
+                <div class="sponsored-sub">Clean social layouts.</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="right-section">
+            <div class="contacts-header">
+              <h3 class="right-title">Contacts</h3>
+            </div>
+            <div id="contacts-list" class="contacts-list"></div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,12 @@
+{
+  "name": "sigma-social-facebook-style-clone",
+  "version": "1.0.0",
+  "description": "A modern static social feed UI inspired by Facebook, built as a single-page HTML/CSS/JS app.",
+  "scripts": {
+    "start": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

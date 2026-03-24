@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Facebook</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="logo-circle">f</div>
+          <input
+            class="search-input"
+            placeholder="Search Facebook"
+            type="search"
+          />
+        </div>
+        <div class="topbar-center">
+          <button class="nav-icon-button nav-icon-active">Home</button>
+          <button class="nav-icon-button">Watch</button>
+          <button class="nav-icon-button">Marketplace</button>
+          <button class="nav-icon-button">Groups</button>
+        </div>
+        <div class="topbar-right">
+          <button class="circle-button">+</button>
+          <button class="circle-button">💬</button>
+          <button class="circle-button">🔔</button>
+          <button class="profile-chip">
+            <span class="avatar avatar-sm">P</span>
+            <span>Prash</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar sidebar-left">
+          <ul class="left-menu">
+            <li class="left-menu-item">
+              <a href="profile.html" class="left-menu-link">
+                <div class="avatar avatar-sm avatar-blue">P</div>
+                <span>Prash</span>
+              </a>
+            </li>
+            <li class="left-menu-item left-menu-active">
+              <span class="left-menu-icon">🏠</span>
+              <span>Friends</span>
+            </li>
+            <li class="left-menu-item">
+              <span class="left-menu-icon">🕒</span>
+              <span>Memories</span>
+            </li>
+            <li class="left-menu-item">
+              <span class="left-menu-icon">💾</span>
+              <span>Saved</span>
+            </li>
+            <li class="left-menu-item">
+              <span class="left-menu-icon">👥</span>
+              <span>Groups</span>
+            </li>
+            <li class="left-menu-item">
+              <span class="left-menu-icon">🏬</span>
+              <span>Marketplace</span>
+            </li>
+          </ul>
+        </aside>
+
+        <section id="home-feed" class="feed">
+          <section class="stories-row">
+            <div class="story-tile create-story">
+              <div class="story-image">
+                <div class="avatar avatar-md avatar-blue">P</div>
+              </div>
+              <button class="story-add-button">+</button>
+              <span class="story-label">Create story</span>
+            </div>
+
+            <div class="story-tile">
+              <div class="story-image story-placeholder-a"></div>
+              <span class="story-author">Alice</span>
+            </div>
+            <div class="story-tile">
+              <div class="story-image story-placeholder-b"></div>
+              <span class="story-author">Brian</span>
+            </div>
+            <div class="story-tile">
+              <div class="story-image story-placeholder-c"></div>
+              <span class="story-author">Chloe</span>
+            </div>
+          </section>
+
+          <section class="composer-card">
+            <div class="composer-top">
+              <div class="avatar avatar-md avatar-blue">P</div>
+              <input
+                id="composer-input"
+                class="composer-input"
+                placeholder="What's on your mind, Prash?"
+              />
+            </div>
+            <div class="composer-post-row">
+              <button id="post-button" class="post-submit-button">Post</button>
+            </div>
+            <div class="composer-divider"></div>
+            <div class="composer-bottom">
+              <button class="composer-action">
+                <span class="composer-icon red">●</span>
+                <span>Live video</span>
+              </button>
+              <button class="composer-action">
+                <span class="composer-icon green">🖼</span>
+                <span>Photo/video</span>
+              </button>
+              <button class="composer-action">
+                <span class="composer-icon yellow">😊</span>
+                <span>Feeling/activity</span>
+              </button>
+            </div>
+          </section>
+
+          <section id="feed-list" class="feed-list"></section>
+        </section>
+
+        <aside class="sidebar sidebar-right">
+          <section class="right-section">
+            <h3 class="right-title">Sponsored</h3>
+            <div class="sponsored-item">
+              <div class="sponsored-thumb sponsored-thumb-1"></div>
+              <div class="sponsored-text">
+                <div class="sponsored-heading">Build with Cursor</div>
+                <div class="sponsored-sub">Ship full‑stack faster.</div>
+              </div>
+            </div>
+            <div class="sponsored-item">
+              <div class="sponsored-thumb sponsored-thumb-2"></div>
+              <div class="sponsored-text">
+                <div class="sponsored-heading">Sigma Social UI</div>
+                <div class="sponsored-sub">Clean social layouts.</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="right-section">
+            <div class="contacts-header">
+              <h3 class="right-title">Contacts</h3>
+            </div>
+            <div id="contacts-list" class="contacts-list"></div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
